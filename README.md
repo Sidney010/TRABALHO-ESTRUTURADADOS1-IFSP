@@ -5,7 +5,7 @@
 **Disciplina:** Estruturas de Dados I  
 **Professor:** Evandro  
 **Autor:** Sidney Campos Aragão
-**Data:** Novembro de 2026
+**Data:** 27/11/2026
 
 ---
 
