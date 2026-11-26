@@ -3,8 +3,6 @@
  * Estruturas de Dados I - IFSP São Paulo (BSI)
  * Autor: Sidney Campos Aragão
  *
- * Compilar (gcc/MinGW):  gcc -O2 ordenacao.c -o ordenacao
- * (use SEMPRE a mesma flag de otimização em todos os testes e cite-a no relatório)
  *
  * Algoritmos por comparação : Bubble, Selection, Insertion, Merge, Quick, Heap
  * Algoritmos lineares       : Counting, Radix (LSD, base 256), Bucket
@@ -33,7 +31,7 @@
 
 #define SEED            42        /* mesma semente => resultados reprodutíveis   */
 #define RANGE_MIN       0
-#define RANGE_MAX       5000000   /* intervalo sugerido no enunciado             */
+#define RANGE_MAX       1000000   /* intervalo sugerido no enunciado             */
 
 /* Algoritmos O(n²) só rodam até este N (Bubble pode levar muitos
  * minutos por execução). */
@@ -45,7 +43,7 @@ static const int TAMANHOS[] = {10, 50, 100, 500, 1000, 5000, 10000,
                                50000, 100000, 500000};
 #define NUM_TAMANHOS ((int)(sizeof(TAMANHOS) / sizeof(TAMANHOS[0])))
 
-/* Quantidade de execuções por N (mínimo exigido: 3). Em N pequeno o tempo é
+/* Quantidade de execuções por N. Em N pequeno o tempo é
  * minúsculo e ruidoso, então repetimos mais vezes para estabilizar a média. */
 static int numExecucoes(int n) {
     if (n <= 1000)  return 100;
