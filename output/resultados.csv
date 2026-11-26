@@ -1,0 +1,91 @@
+algoritmo,categoria,complexidade,N,execucoes,media_ms
+Bubble Sort,Comparacao,O(n^2),10,100,0.000370
+Bubble Sort,Comparacao,O(n^2),50,100,0.004508
+Bubble Sort,Comparacao,O(n^2),100,100,0.020137
+Bubble Sort,Comparacao,O(n^2),500,100,0.648811
+Bubble Sort,Comparacao,O(n^2),1000,100,2.165331
+Bubble Sort,Comparacao,O(n^2),5000,10,49.513840
+Bubble Sort,Comparacao,O(n^2),10000,10,217.069840
+Bubble Sort,Comparacao,O(n^2),50000,3,7595.272300
+Bubble Sort,Comparacao,O(n^2),100000,3,30627.812033
+Bubble Sort,Comparacao,O(n^2),500000,3,818389.135700
+Selection Sort,Comparacao,O(n^2),10,100,0.000201
+Selection Sort,Comparacao,O(n^2),50,100,0.003054
+Selection Sort,Comparacao,O(n^2),100,100,0.014791
+Selection Sort,Comparacao,O(n^2),500,100,0.365557
+Selection Sort,Comparacao,O(n^2),1000,100,1.286765
+Selection Sort,Comparacao,O(n^2),5000,10,35.900300
+Selection Sort,Comparacao,O(n^2),10000,10,135.229320
+Selection Sort,Comparacao,O(n^2),50000,3,3170.315333
+Selection Sort,Comparacao,O(n^2),100000,3,14839.200867
+Selection Sort,Comparacao,O(n^2),500000,3,312663.869800
+Insertion Sort,Comparacao,O(n^2),10,100,0.000137
+Insertion Sort,Comparacao,O(n^2),50,100,0.001693
+Insertion Sort,Comparacao,O(n^2),100,100,0.006591
+Insertion Sort,Comparacao,O(n^2),500,100,0.186937
+Insertion Sort,Comparacao,O(n^2),1000,100,0.621305
+Insertion Sort,Comparacao,O(n^2),5000,10,19.532730
+Insertion Sort,Comparacao,O(n^2),10000,10,71.076060
+Insertion Sort,Comparacao,O(n^2),50000,3,1687.114467
+Insertion Sort,Comparacao,O(n^2),100000,3,6782.873033
+Insertion Sort,Comparacao,O(n^2),500000,3,202068.864100
+Merge Sort,Comparacao,O(n log n),10,100,0.000607
+Merge Sort,Comparacao,O(n log n),50,100,0.001700
+Merge Sort,Comparacao,O(n log n),100,100,0.003328
+Merge Sort,Comparacao,O(n log n),500,100,0.016408
+Merge Sort,Comparacao,O(n log n),1000,100,0.063758
+Merge Sort,Comparacao,O(n log n),5000,10,0.482080
+Merge Sort,Comparacao,O(n log n),10000,10,1.036710
+Merge Sort,Comparacao,O(n log n),50000,3,5.979900
+Merge Sort,Comparacao,O(n log n),100000,3,12.811033
+Merge Sort,Comparacao,O(n log n),500000,3,101.865000
+Quick Sort,Comparacao,O(n log n),10,100,0.000188
+Quick Sort,Comparacao,O(n log n),50,100,0.001379
+Quick Sort,Comparacao,O(n log n),100,100,0.002070
+Quick Sort,Comparacao,O(n log n),500,100,0.026695
+Quick Sort,Comparacao,O(n log n),1000,100,0.032273
+Quick Sort,Comparacao,O(n log n),5000,10,0.493790
+Quick Sort,Comparacao,O(n log n),10000,10,1.136180
+Quick Sort,Comparacao,O(n log n),50000,3,6.510233
+Quick Sort,Comparacao,O(n log n),100000,3,13.684867
+Quick Sort,Comparacao,O(n log n),500000,3,87.450600
+Heap Sort,Comparacao,O(n log n),10,100,0.000305
+Heap Sort,Comparacao,O(n log n),50,100,0.001519
+Heap Sort,Comparacao,O(n log n),100,100,0.005855
+Heap Sort,Comparacao,O(n log n),500,100,0.052484
+Heap Sort,Comparacao,O(n log n),1000,100,0.103227
+Heap Sort,Comparacao,O(n log n),5000,10,0.914050
+Heap Sort,Comparacao,O(n log n),10000,10,1.650310
+Heap Sort,Comparacao,O(n log n),50000,3,9.602900
+Heap Sort,Comparacao,O(n log n),100000,3,21.267633
+Heap Sort,Comparacao,O(n log n),500000,3,158.382067
+Counting Sort,Linear,O(n + K),10,100,17.220185
+Counting Sort,Linear,O(n + K),50,100,19.558546
+Counting Sort,Linear,O(n + K),100,100,19.880676
+Counting Sort,Linear,O(n + K),500,100,20.946962
+Counting Sort,Linear,O(n + K),1000,100,22.840603
+Counting Sort,Linear,O(n + K),5000,10,23.997160
+Counting Sort,Linear,O(n + K),10000,10,19.876450
+Counting Sort,Linear,O(n + K),50000,3,23.402000
+Counting Sort,Linear,O(n + K),100000,3,22.274467
+Counting Sort,Linear,O(n + K),500000,3,40.857333
+Radix Sort,Linear,O(d(n + b)),10,100,0.003212
+Radix Sort,Linear,O(d(n + b)),50,100,0.002884
+Radix Sort,Linear,O(d(n + b)),100,100,0.003740
+Radix Sort,Linear,O(d(n + b)),500,100,0.009892
+Radix Sort,Linear,O(d(n + b)),1000,100,0.017825
+Radix Sort,Linear,O(d(n + b)),5000,10,0.081270
+Radix Sort,Linear,O(d(n + b)),10000,10,0.168430
+Radix Sort,Linear,O(d(n + b)),50000,3,0.795300
+Radix Sort,Linear,O(d(n + b)),100000,3,1.661667
+Radix Sort,Linear,O(d(n + b)),500000,3,9.339300
+Bucket Sort,Linear,O(n) medio,10,100,0.000842
+Bucket Sort,Linear,O(n) medio,50,100,0.001246
+Bucket Sort,Linear,O(n) medio,100,100,0.002148
+Bucket Sort,Linear,O(n) medio,500,100,0.008921
+Bucket Sort,Linear,O(n) medio,1000,100,0.017860
+Bucket Sort,Linear,O(n) medio,5000,10,0.132440
+Bucket Sort,Linear,O(n) medio,10000,10,0.296600
+Bucket Sort,Linear,O(n) medio,50000,3,1.392800
+Bucket Sort,Linear,O(n) medio,100000,3,3.408567
+Bucket Sort,Linear,O(n) medio,500000,3,24.615900
